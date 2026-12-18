@@ -60,7 +60,6 @@ $conn = mysqli_connect("localhost", "root", "", "college");
 if (!$conn) {
     die("Connection failed: " . mysqli_connect_error());
 }
-?>
 $sql = "INSERT INTO students (name, email, age)
         VALUES ('Ram', 'ram@gmail.com', 20)";
 
